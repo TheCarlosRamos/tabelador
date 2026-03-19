@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tabelas — 2026 e 2027</title>
+  <link rel="stylesheet" href="styles.css" />
+  <!-- SheetJS (XLSX) -->
+  <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+  <!-- jsPDF + autoTable -->
+  <script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/jspdf-autotable@3.8.2/dist/jspdf.plugin.autotable.min.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Tabelas — 2026 e 2027</h1>
+    <div class="file-group">
+      <label><strong>Planilha 1 (2026):</strong> <input id="file1" type="file" accept=".xlsx,.xls" /></label>
+      <label><strong>Planilha 2 (2027):</strong> <input id="file2" type="file" accept=".xlsx,.xls" /></label>
+    </div>
+    <div class="spacer"></div>
+    <div class="filter-group">
+      <label><input type="checkbox" id="filterGreen" /> Ocultar alertas verdes (nível 2)</label>
+    </div>
+    <button id="btnPdf" class="primary" disabled>Exportar PDF</button>
+  </header>
+
+  <main>
+    <section id="card1" class="table-card" hidden>
+      <div class="table-title">META (2026)</div>
+      <div class="scroll-x">
+        <table id="table1">
+          <thead>
+            <tr>
+              <th class="col-emp">EMPREENDIMENTO</th>
+              <th class="col-int-afet">INTERVENÇÃO AFETADA</th>
+              <th class="col-km-i">KM I</th>
+              <th class="col-km-f">KM F</th>
+              <th class="col-interf">INTERFERÊNCIA</th>
+              <th class="col-principal">PRINCIPAL</th>
+              <th class="col-alerta">ALERTA</th>
+              <th class="col-proc">Nº PROCESSO</th>
+              <th class="col-data">DATA DO PROTOCOLO</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <div class="muted" style="padding:8px 12px;">Exibindo todos os registros importados.</div>
+    </section>
+
+    <section id="card2" class="table-card" hidden>
+      <div class="table-title">META (2027)</div>
+      <div class="scroll-x">
+        <table id="table2">
+          <thead>
+            <tr>
+              <th class="col-emp">EMPREENDIMENTO</th>
+              <th class="col-int-afet">INTERVENÇÃO AFETADA</th>
+              <th class="col-km-i">KM I</th>
+              <th class="col-km-f">KM F</th>
+              <th class="col-interf">INTERFERÊNCIA</th>
+              <th class="col-principal">PRINCIPAL</th>
+              <th class="col-alerta">ALERTA</th>
+              <th class="col-proc">Nº PROCESSO</th>
+              <th class="col-data">DATA DO PROTOCOLO</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <div class="muted" style="padding:8px 12px;">Exibindo todos os registros importados.</div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
+
+
+
