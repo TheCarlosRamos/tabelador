@@ -30,4 +30,3 @@ Este pacote entrega uma interface web que:
 
 ---
 
-Feito por M365 Copilot para o Carlos. 🙂
